@@ -4,7 +4,7 @@
 
 **A universal, AI-orchestrated video-as-code framework that turns research briefs into deterministic flat-vector explainers (16:9), native vertical Shorts (9:16), inline word-highlighted WebVTT captions, and multi-track timelines ready for any video editor (MCP NLE & OpenTimelineIO).**
 
-[![Watch Showreel](https://img.shields.io/badge/%E2%96%B6%20Watch%20Showreel-1080p%20%C2%B7%201%3A08%20Audio-22D3EE?style=for-the-badge&labelColor=0D1530)](https://rymn.me/agentic-video-production-pipeline/)
+[![Watch Showreel](https://img.shields.io/badge/%E2%96%B6%20Watch%20Showreel-1080p%20%C2%B7%201%3A08%20Audio-22D3EE?style=for-the-badge&labelColor=0D1530)](https://cdn.jsdelivr.net/gh/waskok/agentic-video-production-pipeline@main/docs/media/showreel_1080p.mp4)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](studio/tsconfig.json)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](studio/package.json)
 [![Remotion](https://img.shields.io/badge/Remotion-4.0-0B84F3?style=for-the-badge)](studio/src/Root.tsx)
@@ -13,7 +13,7 @@
 
 <br />
 
-<a href="https://rymn.me/agentic-video-production-pipeline/" title="Watch full 1080p showreel with ElevenLabs narration & SFX">
+<a href="https://cdn.jsdelivr.net/gh/waskok/agentic-video-production-pipeline@main/docs/media/showreel_1080p.mp4" title="Watch full 1080p showreel with ElevenLabs narration & SFX">
   <img src="docs/media/hero_motion.gif" alt="Hero preview: X-Ray Code Blueprint Scanner, 5-Pod Multi-Agent Fan-Out, and Dual-Aspect 16:9 + Native 9:16 Delivery" width="880" />
 </a>
 
@@ -31,11 +31,11 @@ Every frame of this self-demonstrating meta-explainer — every shadow, light be
 
 <!-- Optional: to embed GitHub's inline native player directly on this page, open README.md in the GitHub web editor and drag-and-drop docs/media/showreel_1080p.mp4 (8.6 MB) here -->
 
-<a href="https://rymn.me/agentic-video-production-pipeline/">
+<a href="https://cdn.jsdelivr.net/gh/waskok/agentic-video-production-pipeline@main/docs/media/showreel_1080p.mp4">
   <img src="docs/media/showreel_poster.png" alt="Watch the full 1080p Agentic Video Production Pipeline showreel with voiceover and SFX" width="860" />
 </a>
 
-**[▶ Open Interactive 1080p Player with Chapters (Audio + SFX)](https://rymn.me/agentic-video-production-pipeline/)** &nbsp;·&nbsp; **[Direct MP4 (`docs/media/showreel_1080p.mp4` · 8.6 MB)](docs/media/showreel_1080p.mp4)**
+**[▶ Play Full 1080p Showreel in Browser (Audio + SFX · 1:08)](https://cdn.jsdelivr.net/gh/waskok/agentic-video-production-pipeline@main/docs/media/showreel_1080p.mp4)** &nbsp;·&nbsp; **[View MP4 in Repo (`docs/media/showreel_1080p.mp4` · 8.6 MB)](docs/media/showreel_1080p.mp4)**
 
 </div>
 
