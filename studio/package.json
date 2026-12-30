@@ -1,0 +1,29 @@
+{
+  "name": "agentic-video-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Programmatic 2D vector animation studio (Remotion + React/SVG) orchestrated by AI agents",
+  "scripts": {
+    "start": "remotion studio",
+    "studio": "remotion studio",
+    "render:test": "remotion render PipelineDemo16x9 out/pipeline_demo_16x9.mp4",
+    "render:still": "remotion still PipelineDemo16x9 out/preview.png --frame=90",
+    "render": "remotion render",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "@remotion/google-fonts": "4.0.550",
+    "@remotion/noise": "4.0.550",
+    "@remotion/paths": "4.0.550",
+    "gsap": "^3.15.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.550",
+    "roughjs": "^4.6.6"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.2"
+  }
+}

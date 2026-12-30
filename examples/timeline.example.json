@@ -1,0 +1,48 @@
+{
+  "name": "Example_Episode_01",
+  "fps": 30,
+  "tracks": {
+    "V1_Scenes": [
+      {
+        "name": "Block01_Intro",
+        "path": "episodes/ep01_demo/renders/01_intro.mp4",
+        "timeline_start": 0.0,
+        "duration": 52.93
+      },
+      {
+        "name": "Block02_DeepDive",
+        "path": "episodes/ep01_demo/renders/02_deep_dive.mp4",
+        "timeline_start": 52.93,
+        "duration": 60.6
+      }
+    ],
+    "A1_Voice": [
+      {
+        "name": "VO_01_Intro",
+        "path": "episodes/ep01_demo/audio/01_intro.mp3",
+        "timeline_start": 0.0,
+        "duration": 52.24
+      }
+    ],
+    "A2_SFX": [
+      {
+        "name": "Transition_Whoosh",
+        "path": "episodes/ep01_demo/sfx/deep_whoosh.wav",
+        "timeline_start": 52.6,
+        "duration": 0.8
+      }
+    ]
+  },
+  "markers": [
+    {
+      "time": 0.0,
+      "name": "[CHAPTER] 00:00 Hook & Core Question",
+      "color": "CYAN"
+    },
+    {
+      "time": 52.93,
+      "name": "[CHAPTER] 00:53 How It Works",
+      "color": "YELLOW"
+    }
+  ]
+}

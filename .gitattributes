@@ -1,0 +1,4 @@
+# Mark bundled agent skill packs and style references as vendored so GitHub's
+# language bar accurately reflects the core TypeScript & Python pipeline code.
+.agents/** linguist-vendored
+styles/** linguist-vendored

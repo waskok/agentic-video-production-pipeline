@@ -1,0 +1,6 @@
+# Python dependencies for tools/ media, TTS, captioning, and NLE export scripts
+requests>=2.31.0
+python-dotenv>=1.0.1
+opentimelineio>=0.17.0
+numpy>=1.26.0
+Pillow>=10.2.0

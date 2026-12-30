@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local agent instructions (copy AGENT_RULES.example.md -> GEMINI.md or CLAUDE.md)
+GEMINI.md
+CLAUDE.md
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Remotion
+studio/node_modules/
+studio/out/
+
+# Heavy episode render artifacts
+episodes/*/renders/
+episodes/*/audio/*.mp3
+episodes/*/audio/*.wav
+episodes/*/resolve_export/clips/*.mp4
+episodes/*/resolve_export/clips/*.mov
+
+# OS files
+.DS_Store
+Thumbs.db
